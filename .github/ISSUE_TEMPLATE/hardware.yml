@@ -1,0 +1,11 @@
+name: Hardware research
+description: PCB, component, pinout or physical investigation
+title: "hardware: "
+labels: [hardware]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+    validations:
+      required: true

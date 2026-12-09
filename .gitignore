@@ -1,0 +1,28 @@
+# Sensitive and generated evidence
+evidence/original/
+evidence/raw/
+*.pcap
+*.pcapng
+*.cap
+*.bin
+*.img
+*.trx
+*.ubi
+*.nand
+*.spi
+*.rom
+*.zip
+*.rar
+*.7z
+*.raw
+*.cookie
+*.session
+*.pem
+*.key
+*.env
+__pycache__/
+.pytest_cache/
+
+# Local tooling
+.venv/
+*.log

@@ -1,0 +1,11 @@
+name: Compatibility report
+description: Compare another Technicolor or Broadcom device
+title: "compatibility: "
+labels: [compatibility]
+body:
+  - type: textarea
+    id: device
+    attributes:
+      label: Device and evidence
+    validations:
+      required: true

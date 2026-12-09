@@ -1,0 +1,22 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON
+        run: python -m json.tool evidence/snmp/inventory-summary.json >/dev/null
+      - name: Check obvious secret patterns
+        run: |
+          ! grep -RInE 'CPE#[A-Za-z0-9]|Authorization:|Set-Cookie:|-----BEGIN (RSA|OPENSSH|EC) PRIVATE KEY-----' --exclude-dir=.git .
+      - name: Check required files
+        run: |
+          test -f README.md
+          test -f README.es.md
+          test -f AGENTS.md
+          test -f research/findings-index.md

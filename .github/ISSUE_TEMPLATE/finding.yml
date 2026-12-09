@@ -1,0 +1,18 @@
+name: New finding
+description: Report a reproducible technical finding
+title: "finding: "
+labels: [research]
+body:
+  - type: input
+    id: state
+    attributes:
+      label: State
+      placeholder: CONFIRMED / DOCUMENTED / HYPOTHESIS / INCONCLUSIVE
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and limitations
+    validations:
+      required: true

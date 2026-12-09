@@ -1,0 +1,11 @@
+name: SNMP report
+description: Sanitized SNMP observation or MIB mapping
+title: "snmp: "
+labels: [snmp]
+body:
+  - type: textarea
+    id: report
+    attributes:
+      label: Method, OIDs and result
+    validations:
+      required: true

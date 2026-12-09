@@ -1,0 +1,11 @@
+name: Firmware research
+description: Firmware, bootloader or offline source analysis
+title: "firmware: "
+labels: [firmware]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and source
+    validations:
+      required: true

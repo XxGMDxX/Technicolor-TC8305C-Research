@@ -1,0 +1,11 @@
+name: Documentation correction
+description: Correct or improve project documentation
+title: "docs: "
+labels: [documentation]
+body:
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction
+    validations:
+      required: true

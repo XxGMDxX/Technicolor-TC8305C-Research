@@ -1,0 +1,24 @@
+{
+  "status": "sanitized_summary",
+  "method": "PySNMP SNMPv2c GET/GETBULK only",
+  "writes_performed": false,
+  "varbind_total": 1445,
+  "trees": {
+    "SNMPv2-MIB.system": 11,
+    "IF-MIB.ifTable": 352,
+    "IF-MIB.ifXTable": 304,
+    "IP-MIB.ipAddrTable": 5,
+    "IP-MIB.ipAddressTable": 9,
+    "IP-MIB.ipNetToMediaTable": 4,
+    "IP-MIB.ipRouteTable": 0,
+    "IP-FORWARD-MIB.ipCidrRouteTable": 0,
+    "BRIDGE-MIB": 0,
+    "Q-BRIDGE-MIB": 0,
+    "DOCS-CABLE-DEVICE-MIB": 6,
+    "THOMSON-private": 202,
+    "BROADCOM-private": 377,
+    "CABLEHOME": 175
+  },
+  "interfaces": ["wan0", "eth0", "eth1", "eth2", "eth3", "Hal31", "Hal33", "rdo0", "wln0-wln8"],
+  "privacy": "Device IPs, MAC addresses, serials, credentials and raw varbind values omitted."
+}
