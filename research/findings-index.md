@@ -13,3 +13,9 @@
 | TC8305-WAN-001 | 03 | INCONCLUSIVE | Ethernet WAN was not demonstrated. |
 | TC8305-BCM-001 | 03 | DOCUMENTED | BCM53124S has generic switch/IMP/VLAN capabilities. |
 | TC8305-OPENWRT-001 | 03 | HYPOTHESIS | TC7200/BCM3383 source may guide offline analysis but is not a compatible firmware base. |
+| TC8305-UART-001 | 05 | CONFIRMED | A readable TC8305.E boot capture was obtained at 115200 8N1 with no flow control. |
+| TC8305-UART-002 | 05 | CONFIRMED | The boot log initializes `/dev/ser0` and `/dev/ser1`; physical pin mapping remains unverified. |
+| TC8305-FW-002 | 05 | CONFIRMED | The boot log independently reports the expected model, firmware, bootloader and image filename. |
+| TC8305-FW-003 | 05 | CONFIRMED | Startup registers four managed Ethernet switch LAN interfaces, a DOCSIS CableModem WAN interface, an eRouter forwarder and a NAT session manager. |
+| TC8305-WAN-002 | 05 | INCONCLUSIVE | The log provides no evidence of a selectable RJ45 Ethernet WAN, external Ethernet DHCP client or Ethernet uplink VLAN mapping. |
+
